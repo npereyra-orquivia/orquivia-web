@@ -27,11 +27,11 @@
     "note": ["Ejemplo de recorrido. Los campos y las funciones se definen para cada aplicación.", "Illustrative workflow. Fields and features are defined for each application."]
   },
   "integrations": {
-    "title": ["Un dato de origen. Un recorrido conectado.", "One source. A connected workflow."],
+    "title": ["De la entrega al borrador de facturación.", "From project delivery to a draft invoice."],
     "steps": [
-      [["Origen", "Source"], ["Dónde se registra el dato", "Where information is recorded"]],
-      [["Validación", "Validation"], ["Qué debe comprobarse", "What needs to be checked"]],
-      [["Destino", "Destination"], ["Dónde tiene que estar disponible", "Where it needs to be available"]]
+      [["Registrar la entrega", "Record the delivery"], ["El responsable valida el hito del proyecto.", "The project lead confirms the milestone."]],
+      [["Preparar el borrador", "Prepare the draft"], ["La conexión traslada el proyecto y el hito a un borrador.", "The integration copies the project and milestone into a draft."]],
+      [["Revisar antes de facturar", "Review before invoicing"], ["Administración comprueba los datos y el importe.", "The accounts team checks the details and amount."]]
     ],
     "note": ["Ejemplo de conexión. Cada integración depende de las capacidades y los permisos de las plataformas.", "Illustrative connection. Each integration depends on platform capabilities and permissions."]
   },

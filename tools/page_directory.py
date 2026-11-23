@@ -32,7 +32,13 @@ PAGE_GROUPS = [
 ]
 
 def render_directory(lang, routes, titles):
-    jump = ''.join(f'<a href="#{group}">{escape(label[lang])}</a>' for group, label, _ in PAGE_GROUPS)
+    shortcuts = [
+        ('servicios', ('Ir a servicios', 'Jump to services')),
+        ('principales', ('Páginas principales', 'Main pages')),
+        ('ideas', ('Ir a Ideas', 'Jump to insights')),
+        ('informacion', ('Información legal y navegación', 'Legal information and navigation')),
+    ]
+    jump = ''.join(f'<a href="#{group}">{label[lang]}</a>' for group, label in shortcuts)
     output = [f'<nav class="directory-jump" aria-label="{("Grupos de páginas", "Page groups")[lang]}">{jump}</nav>']
     number = 0
     for group, label, entries in PAGE_GROUPS:
