@@ -13,6 +13,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://orquivia.com/caso-value-retail.html" />
   </url>
   <url>
+    <loc>https://orquivia.com/caso-app-consultas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orquivia.com/caso-app-consultas.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://orquivia.com/project-query-tracking-case-study.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orquivia.com/caso-app-consultas.html" />
+  </url>
+  <url>
+    <loc>https://orquivia.com/project-query-tracking-case-study.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orquivia.com/caso-app-consultas.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://orquivia.com/project-query-tracking-case-study.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orquivia.com/caso-app-consultas.html" />
+  </url>
+  <url>
     <loc>https://orquivia.com/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://orquivia.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://orquivia.com/en.html" />
