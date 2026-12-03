@@ -78,7 +78,6 @@ body:not(.motion-ready) .hero-story{height:auto}body:not(.motion-ready) .hero-st
 .consulting-photo{margin:0 var(--gutter);position:relative;border-radius:28px;overflow:hidden;background:#e9e9e1}
 .consulting-photo>.editorial-photo{width:100%;height:clamp(300px,37vw,560px);object-position:center 58%}
 .consulting-photo figcaption{position:absolute;right:20px;bottom:18px;background:#faf8f2e8;border-radius:20px;padding:7px 14px;font-size:10px;color:var(--muted)}
-.footer-legal .image-credit{font-size:10px;line-height:1.6;color:var(--muted);margin-top:8px}
 @media(max-width:800px){.service-photo>.editorial-photo{min-height:0;height:auto}.photo-hero{object-position:73% center}.hero-stage>.hero-scrim{background:#10222d;opacity:calc(.59 + var(--shade,.22)*.38)}}
 @media(max-width:540px){.service-photo>.editorial-photo{height:auto}.consulting-photo{margin:0 24px;border-radius:22px}.consulting-photo>.editorial-photo{height:300px}}
 .hero-stage{background:#243b3a}
